@@ -1,0 +1,16 @@
+# Production Dependencies for AI-Powered NIDS
+numpy==2.4.2
+pandas==3.0.1
+scipy==1.17.1
+scikit-learn==1.8.0
+xgboost==3.4.1
+shap==0.52.0
+scapy==2.7.0
+streamlit==1.61.1
+plotly==6.9.0
+python-dotenv==1.0.1
+SQLAlchemy==2.0.48
+joblib==1.5.3
+tqdm==4.67.3
+altair==6.2.2
+rich==13.9.4

@@ -1,0 +1,42 @@
+# Python bytecode & environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local configuration & secrets
+.env
+!.env.example
+
+# Local database & logs
+data/*.db
+data/nids.db
+logs/*.log
+logs/
+
+# Trained model binaries (large files, regenerated via 'python run.py train')
+models/*.pkl
+models/*.npy
+
+# Keep model registry & active model metadata tracked
+!models/model_registry.json
+!models/active_model.json
+
+# IDE & OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

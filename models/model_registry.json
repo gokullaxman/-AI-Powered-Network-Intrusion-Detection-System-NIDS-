@@ -1,0 +1,183 @@
+{
+  "logistic_regression_v1": {
+    "name": "logistic_regression_v1",
+    "file": "logistic_regression_v1.pkl",
+    "is_active": false,
+    "trained_at": "2026-08-23T13:29:14.259009",
+    "random_seed": 42,
+    "python_version": "3.13.12",
+    "platform": "Windows-11-10.0.22621-SP0",
+    "validation_metrics": {
+      "accuracy": 0.9917,
+      "precision": 0.9939,
+      "recall": 0.9909,
+      "detection_rate": 0.9909,
+      "f1_score": 0.9924,
+      "fpr": 0.0074,
+      "fnr": 0.0091,
+      "roc_auc": 0.9991
+    }
+  },
+  "decision_tree_v1": {
+    "name": "decision_tree_v1",
+    "file": "decision_tree_v1.pkl",
+    "is_active": false,
+    "trained_at": "2026-08-23T13:29:14.322612",
+    "random_seed": 42,
+    "python_version": "3.13.12",
+    "platform": "Windows-11-10.0.22621-SP0",
+    "validation_metrics": {
+      "accuracy": 0.9833,
+      "precision": 0.9878,
+      "recall": 0.9818,
+      "detection_rate": 0.9818,
+      "f1_score": 0.9848,
+      "fpr": 0.0148,
+      "fnr": 0.0182,
+      "roc_auc": 0.9831
+    }
+  },
+  "random_forest_v1": {
+    "name": "random_forest_v1",
+    "file": "random_forest_v1.pkl",
+    "is_active": true,
+    "trained_at": "2026-08-23T13:29:14.389075",
+    "random_seed": 42,
+    "python_version": "3.13.12",
+    "platform": "Windows-11-10.0.22621-SP0",
+    "validation_metrics": {
+      "accuracy": 0.9983,
+      "precision": 1.0,
+      "recall": 0.997,
+      "detection_rate": 0.997,
+      "f1_score": 0.9985,
+      "fpr": 0.0,
+      "fnr": 0.003,
+      "roc_auc": 0.9997
+    }
+  },
+  "xgboost_v1": {
+    "name": "xgboost_v1",
+    "file": "xgboost_v1.pkl",
+    "is_active": false,
+    "trained_at": "2026-08-23T13:29:14.400541",
+    "random_seed": 42,
+    "python_version": "3.13.12",
+    "platform": "Windows-11-10.0.22621-SP0",
+    "validation_metrics": {
+      "accuracy": 0.9967,
+      "precision": 0.997,
+      "recall": 0.997,
+      "detection_rate": 0.997,
+      "f1_score": 0.997,
+      "fpr": 0.0037,
+      "fnr": 0.003,
+      "roc_auc": 0.9999
+    }
+  },
+  "mlp_v1": {
+    "name": "mlp_v1",
+    "file": "mlp_v1.pkl",
+    "is_active": false,
+    "trained_at": "2026-08-23T13:29:14.413425",
+    "random_seed": 42,
+    "python_version": "3.13.12",
+    "platform": "Windows-11-10.0.22621-SP0",
+    "validation_metrics": {
+      "accuracy": 0.9917,
+      "precision": 0.9939,
+      "recall": 0.9909,
+      "detection_rate": 0.9909,
+      "f1_score": 0.9924,
+      "fpr": 0.0074,
+      "fnr": 0.0091,
+      "roc_auc": 0.9996
+    }
+  },
+  "multiclass_classifier_v1": {
+    "name": "multiclass_classifier_v1",
+    "file": "multiclass_classifier_v1.pkl",
+    "is_active": false,
+    "trained_at": "2026-08-23T13:29:14.437423",
+    "random_seed": 42,
+    "python_version": "3.13.12",
+    "platform": "Windows-11-10.0.22621-SP0",
+    "validation_metrics": {
+      "accuracy": 0.9967,
+      "macro_f1": 0.9941,
+      "weighted_f1": 0.9966,
+      "macro_precision": 0.9991,
+      "macro_recall": 0.9896,
+      "per_class": {
+        "BENIGN": {
+          "precision": 0.9926,
+          "recall": 1.0,
+          "f1_score": 0.9963,
+          "support": 270
+        },
+        "Botnet": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 24
+        },
+        "Brute Force": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 48
+        },
+        "DDoS": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 72
+        },
+        "DoS": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 90
+        },
+        "Infiltration": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 12
+        },
+        "Port Scan": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 60
+        },
+        "Web Attack": {
+          "precision": 1.0,
+          "recall": 0.9167,
+          "f1_score": 0.9565,
+          "support": 24
+        }
+      },
+      "class_names": [
+        "BENIGN",
+        "Botnet",
+        "Brute Force",
+        "DDoS",
+        "DoS",
+        "Infiltration",
+        "Port Scan",
+        "Web Attack"
+      ]
+    }
+  },
+  "anomaly_detector_v1": {
+    "name": "anomaly_detector_v1",
+    "file": "anomaly_detector_v1.pkl",
+    "is_active": false,
+    "trained_at": "2026-08-23T13:29:14.444765",
+    "random_seed": 42,
+    "python_version": "3.13.12",
+    "platform": "Windows-11-10.0.22621-SP0",
+    "validation_metrics": {}
+  }
+}
